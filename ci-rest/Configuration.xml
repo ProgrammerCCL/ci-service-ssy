@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Database>
+    <SQLDriver>SQLNCLI10</SQLDriver>
+    <ServerName>LAPTOP-KRGDF3GN\SQLEXPRESS</ServerName>
+    <DatabaseName>Test_REST</DatabaseName>
+    <UserID>sa</UserID>
+    <Password>123456</Password>
+    <Language>Set2</Language>
+    <DayLimit>15</DayLimit>
+    <TimeStart>15.55</TimeStart>
+  </Database>
+</Configuration>

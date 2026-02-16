@@ -1,0 +1,1 @@
+dotnet publish -r win-x64 -c Release -o ./publish/win64 --self-contained true /p:PublishSingleFile=true
